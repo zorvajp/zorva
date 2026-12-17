@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZORVA クルーに参加 / Join a crew</title><meta name="robots" content="noindex"><style>
+:root { color-scheme: dark; --bg:#07080a; --s1:#111317; --line:#23262c; --ink:#f2f4ee; --mute:#9aa0a8; --lime:#c8ff2e; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Segoe UI", sans-serif; -webkit-text-size-adjust:100%; }
+main { max-width: 760px; margin: 0 auto; padding: 28px 20px 64px; }
+header { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom: 28px; }
+.brand { display:flex; align-items:center; gap:10px; color:var(--ink); text-decoration:none; font-weight:800; letter-spacing:.18em; }
+.brand svg { width:28px; height:28px; }
+nav a, .lang a { color:var(--mute); text-decoration:none; font-size:14px; margin-left:14px; }
+nav a:hover, .lang a:hover { color:var(--lime); }
+h1 { font-size: 28px; line-height:1.3; margin: 8px 0 6px; }
+h2 { font-size: 20px; margin: 36px 0 8px; padding-top: 12px; border-top: 1px solid var(--line); }
+h3 { font-size: 17px; margin: 24px 0 6px; }
+p, li { color: #dfe2dc; }
+a { color: var(--lime); }
+ul, ol { padding-left: 1.4em; }
+li { margin: 4px 0; }
+.eff { color: var(--mute); font-size: 14px; }
+.table { overflow-x:auto; margin: 14px 0; }
+table { border-collapse: collapse; width:100%; font-size: 14.5px; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align:left; vertical-align:top; }
+th { background: var(--s1); }
+.card { background: var(--s1); border:1px solid var(--line); border-radius: 18px; padding: 18px 20px; margin: 16px 0; }
+.links a { display:block; margin: 6px 0; }
+footer { margin-top: 48px; color: var(--mute); font-size: 13px; }
+</style></head>
+<body><main>
+<header><a class="brand" href="../"><svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#c8ff2e" d="M10 22h80L42 70h22l14-14 9 9-19 19H10L58 36H10z"/></svg>ZORVA</a><nav><a href="../privacy/">プライバシー</a><a href="../terms/">利用規約</a><a href="../tokushoho/">特商法表記</a></nav></header>
+
+
+<style>
+.join { text-align:center; padding-top: 24px; }
+.join h1 { font-size: 30px; letter-spacing: .02em; }
+.code { font: 800 44px/1 ui-monospace, Menlo, monospace; letter-spacing: .28em; padding: 18px 10px 18px 22px; margin: 22px auto 8px;
+  border: 1px solid var(--line); border-radius: 18px; background: var(--s1); display: inline-block; }
+.btn { display:block; max-width: 360px; margin: 14px auto 0; padding: 16px; border-radius: 16px; font-weight: 800; text-decoration: none; }
+.pri { background: var(--lime); color: #0b0f02; }
+.sec { border: 1px solid var(--line); color: var(--ink); }
+.small { color: var(--mute); font-size: 14px; }
+</style>
+<div class="join">
+<h1>ZORVAのクルーに参加しよう<br><span class="small" style="font-size:17px">Join the crew on ZORVA</span></h1>
+<div class="code" id="code">------</div>
+<p class="small">アプリの「クルー」タブ →「参加」でこのコードを入力<br>In the app: Crew tab → Join, then enter this code</p>
+<a class="btn pri" id="open" href="zorva://crews">ZORVAで開く / Open in ZORVA</a>
+<a class="btn sec" href="https://apps.apple.com/jp/app/id6843887731">App Storeで入手 / Get ZORVA</a>
+<p class="small" style="margin-top:28px">まだアプリをお持ちでない場合は、入手してからコードを入力してください。<br>New to ZORVA? Get the app, then enter the code.</p>
+</div>
+<script>
+(function () {
+  var c = (new URLSearchParams(location.search).get('c') || '').toUpperCase();
+  if (!/^[A-Z0-9]{6}$/.test(c)) return;
+  document.getElementById('code').textContent = c;
+  document.getElementById('open').href = 'zorva://crew-join?code=' + c;
+})();
+</script>
+
+<footer>© 2026 豊澤 朝麻 (Asama Toyozawa) · <a href="mailto:zorvajp@gmail.com">zorvajp@gmail.com</a></footer>
+</main></body></html>
