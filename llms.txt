@@ -1,0 +1,73 @@
+# ZORVA
+
+> ZORVA is an iPhone and Apple Watch training app made in Japan: a gym log, HYROX race sims and insights, GPS runs with route suggestions and a voice coach, run clubs (crews), AI nutrition and an AI coach in one app. Free to use, with an optional ZORVA Pro subscription. Japanese and English.
+
+## Key facts
+
+- Name: ZORVA (ゾルバ). App Store name: "ZORVA: Workout, Run & HYROX" (Japanese store: 「ZORVA: 筋トレ記録・ランニング・HYROX」).
+- What it is: an iPhone and Apple Watch app that combines a strength-training log, HYROX race simulations and insights, GPS runs with a voice coach and route suggestions, run clubs (called crews), AI nutrition tracking (calories and macros from a photo or a typed meal) and an AI coach.
+- Made by: Asama Toyozawa (豊澤 朝麻), an independent developer in Japan. First released on the App Store on 12 December 2026.
+- Platforms: iPhone (iOS 16.4 or later) and Apple Watch (watchOS 10 or later). Not on Android.
+- Languages: Japanese and English. Japanese-first: everyday Japanese foods are based on Japan's Standard Tables of Food Composition (8th edition).
+- Price: free to download. Free forever: workout logging, HYROX sims and history, GPS runs, route suggestions, voice coach, history, recovery map, ranks, crews, body weight and cardio tracking.
+- ZORVA Pro (optional subscription): ¥580/month or ¥4,800/year in Japan; US$4.99/month or US$39.99/year in the US. 7-day free trial. Adds the AI coach, AI nutrition, HYROX Insights and race plan, Run Insights (race predictions and a plan to a goal race, guided on iPhone and Apple Watch), crew challenges with XP rewards, all-time charts and CSV export.
+- Privacy: Sign in with Apple; records backed up in the Tokyo region; progress photos never leave the iPhone; no ads and no analytics tools.
+- Available in 174 countries and regions on the App Store (not mainland China).
+- App Store: https://apps.apple.com/app/id6843887731 (Japan: https://apps.apple.com/jp/app/id6843887731)
+- Website: https://zorvaapp.com/ (English: https://zorvaapp.com/en/)
+- Contact: hello@zorvaapp.com · Instagram and TikTok: @zorvajp
+- HYROX is a trademark of its owner; ZORVA is not affiliated with or endorsed by HYROX.
+
+## English pages
+
+- [About ZORVA: who makes it, key facts and press kit](https://zorvaapp.com/en/about/): ZORVA is an iPhone and Apple Watch training app made in Japan by independent developer Asama Toyozawa. Key facts, release history, press kit with logos and screens, and press contact.
+- [How ZORVA differs: one app instead of a gym log, a run app and a calorie app](https://zorvaapp.com/en/compare/): Lifting in one app, runs in another, food in a third, run club RSVPs in a group chat. ZORVA puts it in one place. An honest comparison, including who ZORVA is and isn’t for.
+- [FAQ: ZORVA, the workout, HYROX and running app](https://zorvaapp.com/en/faq/): ZORVA FAQ: what’s free, Pro pricing, devices, how HYROX sims are timed, route suggestions, crews, AI food estimates, where data is stored, and how to cancel or delete your account.
+- [AI fitness coach that reads your own training](https://zorvaapp.com/en/features/ai-coach/): ZORVA Pro’s AI coach reads your workouts, runs, HYROX times, recovery and food, and answers with your numbers. Ask for today’s session and start it in one tap. Weekly review and 7-day plan.
+- [Apple Watch app for lifting, HYROX and runs](https://zorvaapp.com/en/features/apple-watch/): ZORVA on Apple Watch: next set and last time’s numbers with the Digital Crown, a rest timer, HYROX station timing and Watch-only sims, guided Pro run plans and route guidance.
+- [Run club app: crews with events, RSVPs, rankings and challenges](https://zorvaapp.com/en/features/crews/): ZORVA crews are invite-only groups for run clubs, gym friends and HYROX teams: events with Going, Maybe or Can’t, reminders, a weekly goal, rankings and challenges. Free, and private by design.
+- [HYROX training app: time your sims, predict your finish](https://zorvaapp.com/en/features/hyrox/): ZORVA times full and half HYROX sims: tap Done after each part and the walking between parts is split off from your steps. Works with just an Apple Watch. Predicted finish and race plans with Pro.
+- [ZORVA features: workout log, HYROX, runs, crews and AI](https://zorvaapp.com/en/features/): Everything in ZORVA: a workout log, HYROX sims and insights, GPS runs and route suggestions, run clubs (crews), an AI coach, photo-based AI nutrition and an Apple Watch app. Free vs Pro.
+- [AI calorie counter: log meals from a photo or a sentence](https://zorvaapp.com/en/features/nutrition/): ZORVA Pro estimates calories and macros from a photo or a typed meal, with everyday Japanese foods from Japan’s official tables, a daily AI rating and calorie targets that adapt to your weight.
+- [Running app with GPS, a voice coach and route suggestions](https://zorvaapp.com/en/features/running/): ZORVA records GPS runs, walks and rides, reads your time and pace every km, lets you race your past self and suggests free routes from where you are. Race predictions and plans with Pro.
+- [Workout log app: see last time’s weights, log a set in one tap](https://zorvaapp.com/en/features/strength/): ZORVA’s workout log is free: last time’s weight and reps on every set, one-tap logging, automatic PRs, a Lock Screen rest timer, estimated 1RM charts, a muscle recovery map and ranks.
+- [HYROX Roxzone: How to Measure and Cut Your Transition Time](https://zorvaapp.com/en/guides/hyrox-roxzone/): The HYROX Roxzone is the transition area between runs and stations, and the time counts. Why athletes lose minutes there and drills to cut your transition time.
+- [How to Do a HYROX Simulation (Full and Half)](https://zorvaapp.com/en/guides/hyrox-simulation/): How to do a HYROX simulation: full and half sim setups for your gym, swaps if there's no sled, how often to do one, and how to time every split and transition.
+- [The Best App to Train for HYROX: What to Look For](https://zorvaapp.com/en/guides/hyrox-training-app/): What a HYROX training app should track: runs, all 8 stations, full and half sims, transitions, strength and recovery, and how to keep it all in one place.
+- [Guides: HYROX, workout logging, run clubs and nutrition](https://zorvaapp.com/en/guides/): Plain answers to common training questions: how to do a HYROX simulation, cutting Roxzone time, choosing a workout log app, running a run club and photo calorie counting.
+- [Photo Calorie Counting: How to Log Meals With AI](https://zorvaapp.com/en/guides/photo-calorie/): Photo calorie counting uses AI to estimate what's on your plate. Where estimates go wrong, tips for better ones, and how to log meals fast, Japanese food included.
+- [Running a Run Club With an App: Events, RSVPs and Challenges](https://zorvaapp.com/en/guides/run-club-app/): How to run a run club with an app instead of group chats and spreadsheets: events, RSVPs, reminders, weekly goals, rankings and shared distance challenges.
+- [How to Choose a Workout Log App: 7 Features That Matter](https://zorvaapp.com/en/guides/strength-log-app/): 7 features a workout log app needs: last time's weight and reps on every set, one-tap logging, a Lock Screen rest timer, PRs, 1RM charts, routines and backup.
+- [ZORVA: Workout log, HYROX, runs and nutrition in one app (iPhone and Apple Watch)](https://zorvaapp.com/en/): ZORVA is an iPhone and Apple Watch app with a gym log, HYROX sims and insights, GPS runs and routes, run clubs, AI nutrition and an AI coach. Workout logging is free. Made in Japan.
+- [Pricing: Free vs ZORVA Pro ($4.99/month, $39.99/year)](https://zorvaapp.com/en/pricing/): ZORVA is free to download, and the workout log, HYROX sims, GPS runs, route suggestions and crews stay free. ZORVA Pro is $4.99/month or $39.99/year with a 7-day free trial.
+- [Support and contact | ZORVA](https://zorvaapp.com/en/support/): ZORVA support: contact, and how to cancel, restore a purchase, delete your account or get a refund.
+
+## 日本語のページ
+
+- [ZORVAについて｜開発者・プレス向け情報](https://zorvaapp.com/about/): ZORVA（ゾルバ）は、日本の個人開発者・豊澤 朝麻が開発したiPhone・Apple Watchのトレーニングアプリ。概要、主な事実、リリースの歩み、ロゴと画面のプレスキット、取材・お問い合わせ先。
+- [ZORVAの違い｜筋トレ・ラン・HYROX・食事を別々のアプリで管理する場合との比較](https://zorvaapp.com/compare/): 筋トレは記録アプリ、ランはランニングアプリ、食事はカロリー計算アプリ、ランクラブの出欠はLINE。ZORVAはそれをひとつにまとめます。分けて使う場合との違い、向いている人・向いていない人を正直に比較します。
+- [よくある質問｜ZORVA（筋トレ記録・HYROX・ランアプリ）](https://zorvaapp.com/faq/): ZORVAのよくある質問。料金と無料でできること、対応機種、HYROXシムの計測方法、ルート提案、クルー、AIの食事推定、データの保存場所、解約やアカウント削除の方法。
+- [AIコーチ｜あなたの記録から今日のメニューと週のプラン](https://zorvaapp.com/features/ai-coach/): ZORVA ProのAIコーチは、筋トレ・ラン・HYROXのタイム・回復状況・食事の記録を読んで、あなたの数字で答えます。「今日のメニューを作って」でそのまま始められるワークアウトやランに。毎週の振り返りと次の7日間のプランも。
+- [Apple Watch対応の筋トレ・HYROX・ランアプリ](https://zorvaapp.com/features/apple-watch/): ZORVAのApple Watchアプリ。次のセットと前回の記録を表示してDigital Crownで調整、休憩タイマー、HYROXのステーション計測（Apple Watchだけのシムも可）、ProのランプランのガイドとルートのApple Watch道案内。
+- [ランクラブ・仲間づくりアプリ｜クルーでイベント・出欠・ランキング](https://zorvaapp.com/features/crews/): ZORVAのクルーは、ランクラブ、ジム仲間、HYROXチームのための招待制グループ。イベントの出欠（参加・未定・不参加）とリマインダー、週のゴール、ランキング、チャレンジ。体重や食事、GPSのルートは共有されません。無料。
+- [HYROXアプリ｜レースシムの計測と予想タイム・ペース配分](https://zorvaapp.com/features/hyrox/): ZORVAはHYROXのトレーニングアプリ。8ステーションとランが並んだフル・ハーフのシムを「完了」を押すだけで計測し、移動（Roxzone）は歩数から自動で分けて記録。Apple Watchだけでも計測可能。予想完走タイムと大会までのプランはPro。
+- [ZORVAの機能一覧｜筋トレ・HYROX・ラン・クルー・AI](https://zorvaapp.com/features/): ZORVAの機能一覧。筋トレ記録、HYROXのシムと分析、GPSランとルート提案、ランクラブ（クルー）、AIコーチ、写真でカロリー推定できる食事管理、Apple Watchアプリ。無料とProの違いも。
+- [食事管理アプリ｜写真やテキストからAIでカロリー・PFC計算](https://zorvaapp.com/features/nutrition/): ZORVA Proの食事管理。写真を撮るか「吉野家 牛丼 並盛」のように書くだけで、AIがカロリーとPFC（たんぱく質・脂質・炭水化物）を推定。日本食品標準成分表（八訂）にもとづく食品、AIによる1日の評価、体重に合わせて調整される目標。
+- [ランニングアプリ｜GPSラン・日本語ボイスコーチ・ルート提案](https://zorvaapp.com/features/running/): ZORVAのランニング機能。GPSでラン・ウォーク・バイクを記録し、1kmごとのタイムとペースを日本語で読み上げ。距離を選ぶだけで今いる場所から走れるルートを提案（無料）。予想タイムと目標レースまでのプランはPro。
+- [筋トレ記録アプリ｜前回の重量が見える、チェック1回で記録](https://zorvaapp.com/features/strength/): ZORVAの筋トレ記録は無料。すべてのセットに前回の重量と回数を表示し、チェック1回で記録。自己ベストの自動検出、休憩タイマー（ロック画面対応）、推定1RMのグラフ、筋肉の回復マップ、ランクまで。
+- [HYROXのRoxzone（移動）タイムを測って縮める方法](https://zorvaapp.com/guides/hyrox-roxzone/): Roxzoneは、HYROXでランとステーションの間を移動するエリアで、ここでの時間もタイムに含まれます。移動で時間を失う理由、縮めるための5つの練習、練習中に移動時間だけを測る方法、本番のリザルトとの比べ方を解説します。
+- [HYROXシミュレーションのやり方（フル・ハーフ）とタイムの測り方](https://zorvaapp.com/guides/hyrox-simulation/): HYROXシムは、本番と同じ8つのステーションと1 kmランを順番どおりに通して行う練習です。フルとハーフの組み方、器具がないときの代わり、頻度の目安、タイムと移動時間の測り方を、ディビジョン別の重量表とあわせて解説します。
+- [HYROXの練習に使えるアプリの選び方｜おすすめの基準](https://zorvaapp.com/guides/hyrox-training-app/): HYROXの練習で記録したいのは、ラン、8つのステーション、シミュレーション、移動時間、筋トレ、回復です。HYROX向けアプリを選ぶときに確認したい6つの点と、ラン・筋トレ・シムの記録をひとつのアプリにまとめる方法を解説します。
+- [ガイド｜HYROX・筋トレ記録・ランクラブ・食事管理の疑問に答える](https://zorvaapp.com/guides/): HYROXのシムのやり方やRoxzoneの縮め方、筋トレ記録アプリの選び方、ランクラブの運営、写真でのカロリー計算まで。トレーニングのよくある疑問に、ZORVAがわかりやすく答えるガイド集です。
+- [写真でカロリー計算：AIで食事を記録する方法とコツ](https://zorvaapp.com/guides/photo-calorie/): 写真でのカロリー計算は、AIが料理の種類と量を見積もる仕組みで、油やソース、盛りの量によって誤差が出ます。推定の精度を上げる撮り方とメモのコツ、結果の直し方、日本の食事やコンビニ食、外食を手早く記録する方法を解説します。
+- [ランクラブ・ラン仲間の運営に使えるアプリ](https://zorvaapp.com/guides/run-club-app/): ランクラブの運営は、LINEやInstagramのDMで出欠を集め、距離をスプレッドシートで集計すると手間が増えます。イベントの出欠、当日のリマインド、週の目標、ランキング、チャレンジをアプリでまとめる方法を解説します。
+- [筋トレ記録アプリの選び方：本当に必要な7つの機能](https://zorvaapp.com/guides/strength-log-app/): 筋トレ記録アプリを選ぶなら、前回の重量と回数がセットごとに見えること、ワンタップで記録できること、ロック画面のレストタイマーなど7つの機能を確認しましょう。漸進性過負荷の考え方と、無料と有料の違い、Apple Watchでの記録も解説します。
+- [ZORVA｜筋トレ記録・HYROX・ランニング・食事管理をひとつに（iPhone・Apple Watch）](https://zorvaapp.com/): ZORVA（ゾルバ）は、筋トレ記録、HYROXのシムと分析、GPSラン、ランクラブ、AI食事管理、AIコーチをひとつにまとめたiPhone・Apple Watchアプリ。トレーニング記録は無料。日本で開発、日本語と英語に対応。
+- [料金｜無料とZORVA Proの違い（月額580円・年額4,800円）](https://zorvaapp.com/pricing/): ZORVAは無料でダウンロードでき、筋トレ記録・HYROXシム・GPSラン・ルート提案・クルーはずっと無料。ZORVA Proは月額580円または年額4,800円（7日間無料体験）で、AIコーチ、食事管理、HYROX分析、RUN分析などが使えます。
+- [サポート・お問い合わせ | ZORVA](https://zorvaapp.com/support/): ZORVAのサポート。お問い合わせ先、解約・復元・アカウント削除・返金の方法。
+
+## Optional
+
+- [Full text of every page](https://zorvaapp.com/llms-full.txt): all English and Japanese pages as plain text.
+- [Privacy Policy](https://zorvaapp.com/en/privacy/) · [プライバシーポリシー](https://zorvaapp.com/privacy/)
+- [Terms of Use](https://zorvaapp.com/en/terms/) · [利用規約](https://zorvaapp.com/terms/)

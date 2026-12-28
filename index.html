@@ -1,64 +1,221 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ZORVA サポート / Support</title><meta name="robots" content="index,follow"><style>
-:root { color-scheme: dark; --bg:#07080a; --s1:#111317; --line:#23262c; --ink:#f2f4ee; --mute:#9aa0a8; --lime:#c8ff2e; }
-* { box-sizing: border-box; }
-body { margin:0; background:var(--bg); color:var(--ink); font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Segoe UI", sans-serif; -webkit-text-size-adjust:100%; }
-main { max-width: 760px; margin: 0 auto; padding: 28px 20px 64px; }
-header { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom: 28px; }
-.brand { display:flex; align-items:center; gap:10px; color:var(--ink); text-decoration:none; font-weight:800; letter-spacing:.18em; }
-.brand svg { width:28px; height:28px; }
-nav a, .lang a { color:var(--mute); text-decoration:none; font-size:14px; margin-left:14px; }
-nav a:hover, .lang a:hover { color:var(--lime); }
-h1 { font-size: 28px; line-height:1.3; margin: 8px 0 6px; }
-h2 { font-size: 20px; margin: 36px 0 8px; padding-top: 12px; border-top: 1px solid var(--line); }
-h3 { font-size: 17px; margin: 24px 0 6px; }
-p, li { color: #dfe2dc; }
-a { color: var(--lime); }
-ul, ol { padding-left: 1.4em; }
-li { margin: 4px 0; }
-.eff { color: var(--mute); font-size: 14px; }
-.table { overflow-x:auto; margin: 14px 0; }
-table { border-collapse: collapse; width:100%; font-size: 14.5px; }
-th, td { border: 1px solid var(--line); padding: 8px 10px; text-align:left; vertical-align:top; }
-th { background: var(--s1); }
-.card { background: var(--s1); border:1px solid var(--line); border-radius: 18px; padding: 18px 20px; margin: 16px 0; }
-.links a { display:block; margin: 6px 0; }
-footer { margin-top: 48px; color: var(--mute); font-size: 13px; }
-</style></head>
-<body><main>
-<header><a class="brand" href=""><svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#c8ff2e" d="M10 22h80L42 70h22l14-14 9 9-19 19H10L58 36H10z"/></svg>ZORVA</a><nav><a href="privacy/">プライバシー</a><a href="terms/">利用規約</a><a href="tokushoho/">特商法表記</a></nav></header>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ZORVA｜筋トレ記録・HYROX・ランニング・食事管理をひとつに（iPhone・Apple Watch）</title>
+<meta name="description" content="ZORVA（ゾルバ）は、筋トレ記録、HYROXのシムと分析、GPSラン、ランクラブ、AI食事管理、AIコーチをひとつにまとめたiPhone・Apple Watchアプリ。トレーニング記録は無料。日本で開発、日本語と英語に対応。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://zorvaapp.com/"><link rel="alternate" hreflang="ja" href="https://zorvaapp.com/"><link rel="alternate" hreflang="en" href="https://zorvaapp.com/en/"><link rel="alternate" hreflang="x-default" href="https://zorvaapp.com/">
+<meta name="theme-color" content="#07080a">
+<meta name="color-scheme" content="dark">
+<meta name="apple-itunes-app" content="app-id=6843887731">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZORVA">
+<meta property="og:title" content="ZORVA — 昨日の自分より、強く。">
+<meta property="og:description" content="ZORVA（ゾルバ）は、筋トレ記録、HYROXのシムと分析、GPSラン、ランクラブ、AI食事管理、AIコーチをひとつにまとめたiPhone・Apple Watchアプリ。トレーニング記録は無料。日本で開発、日本語と英語に対応。">
+<meta property="og:url" content="https://zorvaapp.com/">
+<meta property="og:image" content="https://zorvaapp.com/assets/img/og-ja.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/BarlowCondensed_800ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=ee43e005">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://zorvaapp.com/#org","name":"ZORVA","alternateName":"ゾルバ","url":"https://zorvaapp.com/","logo":{"@type":"ImageObject","url":"https://zorvaapp.com/assets/img/logo-512.png","width":512,"height":512},"email":"hello@zorvaapp.com","founder":{"@id":"https://zorvaapp.com/#maker"},"foundingDate":"2026","address":{"@type":"PostalAddress","addressCountry":"JP"},"sameAs":["https://apps.apple.com/jp/app/id6843887731","https://www.instagram.com/zorvajp/","https://www.tiktok.com/@zorvajp"]},{"@type":"Person","@id":"https://zorvaapp.com/#maker","name":"Asama Toyozawa","alternateName":"豊澤 朝麻","jobTitle":"Independent app developer","worksFor":{"@id":"https://zorvaapp.com/#org"}},{"@type":"WebSite","@id":"https://zorvaapp.com/#website","url":"https://zorvaapp.com/","name":"ZORVA","inLanguage":["ja","en"],"publisher":{"@id":"https://zorvaapp.com/#org"}},{"@type":"MobileApplication","@id":"https://zorvaapp.com/#app","name":"ZORVA","alternateName":["ゾルバ","ZORVA: 筋トレ記録・ランニング・HYROX","ZORVA: Workout, Run & HYROX"],"description":"筋トレ記録、HYROXのシムと分析、GPSラン、ランクラブ（クルー）、AI食事管理、AIコーチをひとつにしたiPhone・Apple Watchアプリ。日本で開発、日本語と英語に対応。","operatingSystem":"iOS 16.4 or later; watchOS 10 or later","applicationCategory":"HealthApplication","applicationSubCategory":"Fitness","inLanguage":["ja","en"],"url":"https://zorvaapp.com/","installUrl":"https://apps.apple.com/jp/app/id6843887731","sameAs":"https://apps.apple.com/jp/app/id6843887731","datePublished":"2026-12-12","image":"https://zorvaapp.com/assets/img/app-icon.svg","screenshot":["https://zorvaapp.com/assets/img/screen-home-ja.jpg","https://zorvaapp.com/assets/img/screen-logger-ja.jpg","https://zorvaapp.com/assets/img/screen-race-ja.jpg","https://zorvaapp.com/assets/img/screen-run-ja.jpg","https://zorvaapp.com/assets/img/screen-crew-ja.jpg","https://zorvaapp.com/assets/img/screen-nutrition-ja.jpg","https://zorvaapp.com/assets/img/screen-coach-ja.jpg"],"author":{"@id":"https://zorvaapp.com/#maker"},"publisher":{"@id":"https://zorvaapp.com/#org"},"offers":[{"@type":"Offer","name":"無料","price":"0","priceCurrency":"JPY","category":"free"},{"@type":"Offer","name":"ZORVA Pro（月額）","price":"580","priceCurrency":"JPY","category":"subscription","priceSpecification":{"@type":"UnitPriceSpecification","price":"580","priceCurrency":"JPY","billingDuration":"P1M","unitCode":"MON"}},{"@type":"Offer","name":"ZORVA Pro（年額）","price":"4800","priceCurrency":"JPY","category":"subscription","priceSpecification":{"@type":"UnitPriceSpecification","price":"4800","priceCurrency":"JPY","billingDuration":"P1Y","unitCode":"ANN"}}],"featureList":["筋トレ記録（前回の重量・回数、自己ベスト、休憩タイマー）","HYROXレースシム（フル・ハーフ）とステーション計測","GPSラン・ウォーク・バイク、ボイスコーチ、ルート提案","ランクラブ・クルー（週のゴール、ランキング、イベント、チャレンジ）","AI食事管理（写真・テキストからカロリーとPFCを推定）","AIコーチ（今日のメニュー、週の振り返り）","Apple Watchアプリ"]},{"@type":"WebPage","@id":"https://zorvaapp.com/#page","url":"https://zorvaapp.com/","name":"ZORVA｜筋トレ記録・HYROX・ランニング・食事管理をひとつに（iPhone・Apple Watch）","description":"ZORVA（ゾルバ）は、筋トレ記録、HYROXのシムと分析、GPSラン、ランクラブ、AI食事管理、AIコーチをひとつにまとめたiPhone・Apple Watchアプリ。トレーニング記録は無料。日本で開発、日本語と英語に対応。","inLanguage":"ja","isPartOf":{"@id":"https://zorvaapp.com/#website"},"about":{"@id":"https://zorvaapp.com/#app"},"dateModified":"2026-12-28","mainEntity":{"@id":"https://zorvaapp.com/#app"}},{"@type":"FAQPage","@id":"https://zorvaapp.com/#faq","inLanguage":"ja","isPartOf":{"@id":"https://zorvaapp.com/#page"},"mainEntity":[{"@type":"Question","name":"ZORVAは無料で使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい。筋トレ記録、HYROXシム、GPSラン、ルート提案、クルー、体重・有酸素運動の記録は、ずっと無料です。AIコーチや食事管理などはZORVA Pro（月額580円または年額4,800円、7日間無料体験つき）で使えます。"}},{"@type":"Question","name":"Androidでも使えますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。ZORVAはiPhoneとApple Watch専用です（iOS 16.4以降、watchOS 10以降）。"}},{"@type":"Question","name":"HYROXのシムはどうやって計測しますか？","acceptedAnswer":{"@type":"Answer","text":"フルまたはハーフのシムを始めて、各パートの終わりに「完了」を押すだけです。パート間の移動は歩数から自動で分けて計測されます。Apple Watchだけでも計測できます。"}}]}]}</script>
+</head>
+<body class="ja home">
+<a class="skip" href="#main">本文へ</a>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="" aria-label="ZORVA ホーム"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><path fill="#c8ff2e" d="M15.72 32.84L75.21 32.84L71.36 22.89L21.02 68.65L10.08 78.6L24.87 78.6L59.19 78.6L61.56 78.6L63.23 76.92L83.83 56.33L87.87 52.29L79.78 44.2L75.74 48.24L55.15 68.83L59.19 67.16L24.87 67.16L28.72 77.11L79.05 31.35L90 21.4L75.21 21.4L15.72 21.4L10 21.4L10 32.84L15.72 32.84Z"/></svg><img class="word" src="assets/img/wordmark.svg" alt="ZORVA" width="86" height="22"></a>
+<nav class="nav" aria-label="メニュー"><a href="features/">機能</a><a href="pricing/">料金</a><a href="guides/">ガイド</a><a href="faq/">よくある質問</a></nav>
+<div class="right"><a class="lang" href="en/" hreflang="en" lang="en">English</a><a class="btn pri sm" href="https://apps.apple.com/jp/app/id6843887731" rel="noopener">App Storeで入手</a>
+<details class="menu"><summary aria-label="メニュー"><span></span><span></span></summary><div class="sheet"><a href="features/">機能</a><a href="pricing/">料金</a><a href="guides/">ガイド</a><a href="faq/">よくある質問</a><a href="compare/">ZORVAの違い</a><a href="about/">ZORVAについて</a><a href="support/">サポート</a><a class="lang" href="en/" hreflang="en" lang="en">English</a></div></details>
+</div></div></header>
+<main id="main">
 
-
-<h1>ZORVA サポート / Support</h1>
-<p>ZORVAは、トレーニング・食事・進捗をひとつにまとめるiPhoneアプリです。<br>ZORVA is an iPhone app for training, food and progress in one place.</p>
-<div class="card">
-<h3 style="margin-top:0">お問い合わせ / Contact</h3>
-<p><a href="mailto:zorvajp@gmail.com">zorvajp@gmail.com</a><br>日本語・英語でお問い合わせいただけます。/ Write to us in Japanese or English.</p>
+<section class="hero">
+<picture><img src="assets/img/photo-hero.jpg" srcset="assets/img/photo-hero-m.jpg 1000w, assets/img/photo-hero.jpg 2200w" sizes="100vw" width="2200" height="939" alt="雨の夜の道を走るランナー" fetchpriority="high"></picture>
+<div class="wrap">
+<p class="eyebrow">ZORVA · iPhone / Apple Watch</p>
+<h1 class="display">昨日の自分より、<br><em>強く。</em></h1>
+<p class="lead">筋トレ記録、HYROX、ランニング、ランクラブ、食事管理。ZORVAは、毎日のトレーニングに必要なものをひとつにまとめたiPhoneアプリです。いくつものアプリを行き来する必要は、もうありません。</p>
+<p class="btns"><a class="btn pri" href="https://apps.apple.com/jp/app/id6843887731" rel="noopener">App Storeでダウンロード</a><a class="btn ghost" href="features/">機能を見る</a></p>
+<p class="facts">トレーニング記録は無料 · iPhone / Apple Watch · 日本語 / English · 日本で開発</p>
 </div>
-<h2>よくある質問</h2>
-<h3>サブスクリプションを解約するには？</h3>
-<p>iPhoneの「設定」→ 自分の名前 →「サブスクリプション」→「ZORVA」から、いつでも自動更新を停止できます。アプリを削除しただけでは解約になりません。</p>
-<h3>購入を復元するには？</h3>
-<p>同じApple IDでサインインした状態で、アプリの「ZORVA Pro」画面にある「購入を復元」をタップしてください。</p>
-<h3>アカウントを削除するには？</h3>
-<p>アプリの「プロフィール」→「アカウントと同期」→「アカウントを削除」から削除できます。クラウドとこのiPhone上の記録がすべて削除されます。</p>
-<h3>返金について</h3>
-<p>返金はAppleが取り扱います。<a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> からご依頼ください。</p>
-<h2>FAQ</h2>
-<h3>How do I cancel my subscription?</h3>
-<p>On your iPhone, open Settings → your name → Subscriptions → ZORVA and turn off auto-renewal. Deleting the app doesn't cancel it.</p>
-<h3>How do I restore a purchase?</h3>
-<p>Signed in with the same Apple ID, open the ZORVA Pro screen in the app and tap “Restore purchases”.</p>
-<h3>How do I delete my account?</h3>
-<p>In the app: Profile → Account &amp; sync → Delete account. Every record in the cloud and on that iPhone is deleted.</p>
-<h3>Refunds</h3>
-<p>Apple handles refunds. Request one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
-<h2>規約など / Legal</h2>
-<div class="links">
-<a href="privacy/">プライバシーポリシー</a><a href="terms/">利用規約</a><a href="tokushoho/">特定商取引法に基づく表記</a>
-<a href="en/privacy/">Privacy Policy (English)</a><a href="en/terms/">Terms of Use (English)</a>
-</div>
+</section>
 
-<footer>© 2026 豊澤 朝麻 (Asama Toyozawa) · <a href="mailto:zorvajp@gmail.com">zorvajp@gmail.com</a></footer>
-</main></body></html>
+<section class="sec" id="about">
+<div class="wrap split">
+<div>
+<p class="eyebrow">ZORVAとは</p>
+<h2>ジムでも、ロードでも、レースでも。<br>記録はひとつのアプリに。</h2>
+<p class="lead">ZORVA（ゾルバ）は、筋トレ・HYROX・ランを記録し、AIコーチと食事管理でその先までサポートする、日本生まれのトレーニングアプリです。</p>
+<dl class="facts-dl">
+<dt>できること</dt><dd>筋トレ記録、HYROXのレースシムと分析、GPSラン、ルート提案、ランクラブ（クルー）、AI食事管理、AIコーチ</dd>
+<dt>対応</dt><dd>iPhone（iOS 16.4以降）、Apple Watch（watchOS 10以降）</dd>
+<dt>言語</dt><dd>日本語・英語</dd>
+<dt>料金</dt><dd>無料（トレーニング記録・HYROXシム・GPSラン・クルーはずっと無料）。ZORVA Proは月額580円・年額4,800円、7日間の無料体験つき</dd>
+<dt>開発</dt><dd>豊澤 朝麻（個人開発・日本）。2026年12月にApp Storeで公開</dd>
+<dt>データ</dt><dd>Appleでサインイン。記録は東京リージョンに自動バックアップ。広告や行動分析ツールはなし</dd>
+</dl>
+</div>
+<div class="media"><figure class="phone"><img src="assets/img/screen-home-ja.jpg" width="560" height="1217" loading="lazy" decoding="async" alt="ZORVAのホーム画面：ランク、今週のトレーニング、筋肉の回復マップ、クルー"></figure></div>
+</div>
+</section>
+
+<section class="sec" id="features">
+<div class="wrap">
+<p class="eyebrow">機能</p>
+<h2 class="display">ひとつのアプリで、<br>トレーニングのすべてを。</h2>
+<div class="rows">
+<a href="features/strength/"><h3>筋トレ記録</h3><p>前回の重量と回数をすべてのセットに表示。チェック1回で記録、自己ベストも自動で。</p><span class="go">→</span></a>
+<a href="features/hyrox/"><h3>HYROX</h3><p>フル・ハーフのレースシム。「完了」を押すだけで、ステーションと移動のタイムを計測。</p><span class="go">→</span></a>
+<a href="features/running/"><h3>ラン・ルート提案</h3><p>GPSラン、日本語のボイスコーチ、今いる場所から走れるルート提案。</p><span class="go">→</span></a>
+<a href="features/crews/"><h3>ランクラブ・クルー</h3><p>イベントの出欠、週のゴール、ランキング、チャレンジ。招待制で仲間とだけ。</p><span class="go">→</span></a>
+<a href="features/ai-coach/"><h3>AIコーチ <span class="pro">PRO</span></h3><p>あなたの記録を読んで、今日のメニューと週のプランを提案。</p><span class="go">→</span></a>
+<a href="features/nutrition/"><h3>食事管理・写真でカロリー推定 <span class="pro">PRO</span></h3><p>撮るか書くだけで、AIがカロリーとPFCを推定。日本の食品に強い。</p><span class="go">→</span></a>
+<a href="features/apple-watch/"><h3>Apple Watch</h3><p>iPhoneはポケットのまま。セットの記録、HYROXの計測、ランのガイド。</p><span class="go">→</span></a>
+<a href="pricing/"><h3>無料とProの違い</h3><p>記録はずっと無料。Proは月額580円、7日間無料で試せます。</p><span class="go">→</span></a>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="wrap split">
+<div>
+<p class="eyebrow">筋トレ記録</p>
+<h2>前回の記録を見ながら、<br>今日は少しだけ上へ。</h2>
+<p>すべてのセットに前回の重量と回数が並び、「今日は85kgに挑戦」のような目標も提案。チェック1回で記録すると休憩タイマーが自動でスタートし、ロック画面とダイナミックアイランドにも表示されます。</p>
+<ul class="ticks">
+<li>自己ベストを更新するとバナーでお知らせ。種目ごとに推定1RMとボリュームのグラフ</li>
+<li>筋肉マップで回復済み・回復中・疲労ありがひと目でわかる</li>
+<li>トレーニングごとにXP。アイアンからダイヤモンドまでランクアップ</li>
+</ul>
+<p class="btns"><a class="btn ghost" href="features/strength/">筋トレ記録について</a></p>
+</div>
+<div class="media"><figure class="phone"><img src="assets/img/screen-logger-ja.jpg" width="560" height="1217" loading="lazy" decoding="async" alt="筋トレ記録画面：前回の重量と回数、チェックで記録、休憩タイマー"></figure></div>
+</div>
+</section>
+
+<section class="sec">
+<div class="wrap split flip">
+<div>
+<p class="eyebrow">HYROX</p>
+<h2>レース本番と同じ順番で、<br>シムを計測。</h2>
+<p>8つのステーションとランが最初から並んだフル・ハーフのレースシム。各パートで「完了」を押すだけで次へ進み、パート間の移動（Roxzone）は歩数から自動で分けて計測します。Apple Watchだけでもシムができます。</p>
+<ul class="ticks">
+<li>ディビジョンを選ぶと、スレッドやウォールボールの重量が自動で入る</li>
+<li>シムの記録とグラフは無料。大会の公式リザルトも入力できる</li>
+<li>HYROX分析 <span class="pro">PRO</span>：予想完走タイム、ステーション別の目安、大会までのプラン</li>
+</ul>
+<p class="btns"><a class="btn ghost" href="features/hyrox/">HYROX機能について</a></p>
+</div>
+<div class="media"><figure class="phone"><img src="assets/img/screen-race-ja.jpg" width="560" height="1217" loading="lazy" decoding="async" alt="HYROX分析：予想完走タイムとステーション別の目安"></figure><figure class="watch"><img src="assets/img/watch-3-station-ja.jpg" width="416" height="496" loading="lazy" decoding="async" alt="Apple WatchでHYROXのステーションを計測"></figure></div>
+</div>
+</section>
+
+<section class="sec">
+<div class="wrap split">
+<div>
+<p class="eyebrow">ランニング</p>
+<h2>距離を選ぶだけで、<br>今日走るルートが決まる。</h2>
+<p>GPSでラン・ウォーク・バイクを記録。1kmごとのタイムとペースを日本語のボイスコーチが読み上げ、同じルートの自己ベストとの差もリアルタイムで表示します。ルート提案は無料で、近くの公園や名所をめぐるコースを距離・登り・難易度つきで提案します。</p>
+<ul class="ticks">
+<li>ラン中の画面とApple Watchで道案内</li>
+<li>ベスト記録と週間走行距離は無料</li>
+<li>RUN分析 <span class="pro">PRO</span>：5km〜フルマラソンの予想タイムと、目標レースまでの週ごとのメニュー</li>
+</ul>
+<p class="btns"><a class="btn ghost" href="features/running/">ラン機能について</a></p>
+</div>
+<div class="media"><figure class="phone"><img src="assets/img/screen-routes-ja.jpg" width="560" height="1217" loading="lazy" decoding="async" alt="ルート提案：今いる場所から走れるコース"></figure><figure class="phone"><img src="assets/img/screen-run-ja.jpg" width="560" height="1217" loading="lazy" decoding="async" alt="GPSラン中の画面：距離、タイム、ペース、地図"></figure></div>
+</div>
+</section>
+
+<section class="sec">
+<div class="wrap split flip">
+<div>
+<p class="eyebrow">CREW</p>
+<h2>ランクラブも、ジム仲間も。<br>クルーでつながる。</h2>
+<p>クルーを作って参加コードを送るだけ。招待制で、中身はメンバーだけが見られます。週のゴールとランキング、イベントの出欠、「12月に全員で300km」のようなチャレンジで、仲間と続けられます。</p>
+<ul class="ticks">
+<li>イベントは「参加・未定・不参加」で回答。2時間前にリマインダー</li>
+<li>体重・食事・心拍数・GPSのルートはクルーに共有されません</li>
+<li>ZORVAで記録したトレーニングとランだけが数えられるので、ランキングは公平</li>
+</ul>
+<p class="btns"><a class="btn ghost" href="features/crews/">クルー機能について</a></p>
+</div>
+<div class="media"><figure class="phone"><img src="assets/img/screen-crew-ja.jpg" width="560" height="1217" loading="lazy" decoding="async" alt="クルー画面：週のゴール、ランキング、イベント"></figure></div>
+</div>
+</section>
+
+<section class="sec">
+<div class="wrap split">
+<div>
+<p class="eyebrow">ZORVA Pro</p>
+<h2>あなたの記録を知るAIコーチと、<br>撮るだけの食事管理。</h2>
+<p>AIコーチは筋トレ、ラン、HYROXのタイム、回復状況、食事の記録を読んで、あなたの数字で答えます。「今日のメニューを作って」と頼めば、そのまま始められるワークアウトやランに。食事は写真を撮るか「吉野家 牛丼 並盛」のように書くだけで、AIがカロリーとPFCを推定します。</p>
+<ul class="ticks">
+<li>毎週の振り返りと、次の7日間のプラン</li>
+<li>日本食品標準成分表（八訂）にもとづく身近な食品</li>
+<li>毎日の食事をAIが10点満点で評価</li>
+</ul>
+<p class="btns"><a class="btn ghost" href="features/ai-coach/">AIコーチ</a><a class="btn ghost" href="features/nutrition/">食事管理</a></p>
+</div>
+<div class="media"><figure class="phone"><img src="assets/img/screen-coach-ja.jpg" width="560" height="1217" loading="lazy" decoding="async" alt="AIコーチとの会話：今日のメニューを提案"></figure><figure class="phone"><img src="assets/img/screen-nutrition-ja.jpg" width="560" height="1217" loading="lazy" decoding="async" alt="食事管理：カロリーとPFC、AIの1日の評価"></figure></div>
+</div>
+</section>
+
+<section class="sec tight">
+<div class="wrap">
+<div class="stats">
+<div><b>¥0</b><span>トレーニング記録・HYROXシム・GPSラン・クルー</span></div>
+<div><b>8</b><span>HYROXの全ステーションをシムで計測</span></div>
+<div><b>7日間</b><span>ZORVA Proの無料体験</span></div>
+<div><b>JA / EN</b><span>日本語と英語に対応</span></div>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="wrap two">
+<div>
+<p class="eyebrow">プライバシー</p>
+<h2>記録は、あなたのもの。</h2>
+<p>サインインは「Appleでサインイン」だけ。パスワードは不要です。記録は東京リージョンのクラウドに自動でバックアップされ、複数のiPhoneで同期。進捗写真はアップロードしません。広告や行動分析のツールは入っていません。</p>
+<p><a href="privacy/">プライバシーポリシーを読む →</a></p>
+</div>
+<div>
+<p class="eyebrow">よくある質問</p>
+<details class="qa"><summary>ZORVAは無料で使えますか？</summary><div class="a"><p>はい。筋トレ記録、HYROXシム、GPSラン、ルート提案、クルー、体重・有酸素運動の記録は、ずっと無料です。AIコーチや食事管理などはZORVA Pro（月額580円または年額4,800円、7日間無料体験つき）で使えます。</p></div></details>
+<details class="qa"><summary>Androidでも使えますか？</summary><div class="a"><p>いいえ。ZORVAはiPhoneとApple Watch専用です（iOS 16.4以降、watchOS 10以降）。</p></div></details>
+<details class="qa"><summary>HYROXのシムはどうやって計測しますか？</summary><div class="a"><p>フルまたはハーフのシムを始めて、各パートの終わりに「完了」を押すだけです。パート間の移動は歩数から自動で分けて計測されます。Apple Watchだけでも計測できます。</p></div></details>
+<p><a href="faq/">よくある質問をすべて見る →</a></p>
+</div>
+</div>
+</section>
+
+<section class="sec tight" id="support">
+<div class="wrap two">
+<div><p class="eyebrow">サポート</p><h2>お困りのときは</h2></div>
+<div><p>ご質問や不具合のご報告は <a href="mailto:hello@zorvaapp.com">hello@zorvaapp.com</a> まで。日本語・英語でお問い合わせいただけます。解約・購入の復元・アカウント削除の方法は<a href="support/">サポートページ</a>にあります。</p></div>
+</div>
+</section>
+
+<section class="cta"><div class="wrap"><p class="eyebrow">ZORVA</p><h2 class="display">今日のトレーニングから、記録を始めよう。</h2><p>トレーニング記録・HYROXシム・GPSラン・クルーは無料。ZORVA Proは7日間無料で試せます。</p><p class="btns"><a class="btn pri" href="https://apps.apple.com/jp/app/id6843887731" rel="noopener">App Storeでダウンロード</a><a class="btn ghost" href="pricing/">料金</a></p></div></section>
+
+</main>
+<footer class="foot"><div class="wrap">
+<div class="cols">
+<div class="col brandcol"><a class="brand" href=""><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><path fill="#c8ff2e" d="M15.72 32.84L75.21 32.84L71.36 22.89L21.02 68.65L10.08 78.6L24.87 78.6L59.19 78.6L61.56 78.6L63.23 76.92L83.83 56.33L87.87 52.29L79.78 44.2L75.74 48.24L55.15 68.83L59.19 67.16L24.87 67.16L28.72 77.11L79.05 31.35L90 21.4L75.21 21.4L15.72 21.4L10 21.4L10 32.84L15.72 32.84Z"/></svg><img class="word" src="assets/img/wordmark.svg" alt="ZORVA" width="86" height="22"></a>
+<p>日本で、個人開発。<br>無料 · iPhone / Apple Watch · 日本語 / English</p><p><a class="btn pri sm" href="https://apps.apple.com/jp/app/id6843887731" rel="noopener">App Storeで入手</a></p></div>
+<div class="col"><h2>機能</h2><a href="features/strength/">筋トレ記録</a><a href="features/hyrox/">HYROX</a><a href="features/running/">ラン・ルート提案</a><a href="features/crews/">ランクラブ・クルー</a><a href="features/ai-coach/">AIコーチ</a><a href="features/nutrition/">食事管理・写真AI</a><a href="features/apple-watch/">Apple Watch</a></div>
+<div class="col"><h2>ZORVA</h2><a href="pricing/">料金</a><a href="faq/">よくある質問</a><a href="compare/">ZORVAの違い</a><a href="guides/">ガイド</a><a href="about/">ZORVAについて</a></div>
+<div class="col"><h2>サポート</h2><a href="support/">サポート</a><a href="mailto:hello@zorvaapp.com">hello@zorvaapp.com</a><a href="privacy/">プライバシーポリシー</a><a href="terms/">利用規約</a><a href="tokushoho/">特定商取引法に基づく表記</a></div>
+<div class="col"><h2>フォロー</h2><a href="https://www.instagram.com/zorvajp/" rel="me noopener">Instagram @zorvajp</a><a href="https://www.tiktok.com/@zorvajp" rel="me noopener">TikTok @zorvajp</a><a href="https://apps.apple.com/jp/app/id6843887731" rel="noopener">App Store</a></div>
+</div>
+<p class="fine">© 2026 ZORVA · 豊澤 朝麻 (Asama Toyozawa) · HYROXは各権利者の商標です。ZORVAはHYROXと提携しておらず、公認・推奨を受けたものではありません。<br>ZORVAは医療機器ではなく、表示する情報は医学的な助言ではありません。</p>
+</div></footer>
+</body>
+</html>
