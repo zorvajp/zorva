@@ -1,6 +1,6 @@
 # ZORVA: full text of https://zorvaapp.com/
 
-> Generated 2026-12-28. English pages first, then Japanese (日本語).
+> Generated 2026-12-30. English pages first, then Japanese (日本語).
 
 ## Key facts
 
@@ -11,7 +11,7 @@
 - Languages: Japanese and English. Japanese-first: everyday Japanese foods are based on Japan's Standard Tables of Food Composition (8th edition).
 - Price: free to download. Free forever: workout logging, HYROX sims and history, GPS runs, route suggestions, voice coach, history, recovery map, ranks, crews, body weight and cardio tracking.
 - ZORVA Pro (optional subscription): ¥580/month or ¥4,800/year in Japan; US$4.99/month or US$39.99/year in the US. 7-day free trial. Adds the AI coach, AI nutrition, HYROX Insights and race plan, Run Insights (race predictions and a plan to a goal race, guided on iPhone and Apple Watch), crew challenges with XP rewards, all-time charts and CSV export.
-- Privacy: Sign in with Apple; records backed up in the Tokyo region; progress photos never leave the iPhone; no ads and no analytics tools.
+- Privacy: Sign in with Apple; records backed up in the Tokyo region; progress photos never leave the iPhone; no in-app ads and no analytics tools (Meta's SDK only measures ZORVA's own Instagram/Facebook ads; no workout, run or Health data is sent).
 - Available in 174 countries and regions on the App Store (not mainland China).
 - App Store: https://apps.apple.com/app/id6843887731 (Japan: https://apps.apple.com/jp/app/id6843887731)
 - Website: https://zorvaapp.com/ (English: https://zorvaapp.com/en/)
@@ -55,7 +55,7 @@ ZORVA is an iPhone and Apple Watch app that combines a workout log, HYROX race s
 
 - Developer: Asama Toyozawa (豊澤 朝麻), independent developer
 
-- Data: Sign in with Apple, cloud backup in the Tokyo region, no ads or analytics tools
+- Data: Sign in with Apple, cloud backup in the Tokyo region, no in-app ads, no analytics tools
 
 - App Store: apps.apple.com/app/id6843887731
 
@@ -279,7 +279,7 @@ Numbers such as sessions, distance, time and XP, and your event replies. Weight,
 
 **Are there ads or analytics tools?**
 
-No. There are no ads and no analytics tools.
+The App shows no ads and has no analytics tools. It includes Meta’s SDK only to measure ZORVA’s own ads on Instagram and Facebook. Your workouts, runs and Health data are never sent to Meta. See the privacy policy.
 
 **How do I delete my account?**
 
@@ -1530,7 +1530,7 @@ ZORVA is a training app made in Japan. It logs your lifting, HYROX and runs, the
 
 - Made by: Asama Toyozawa, an independent developer in Japan. On the App Store since December 2026
 
-- Your data: Sign in with Apple. Records backed up in the Tokyo region. No ads, no analytics tools
+- Your data: Sign in with Apple. Records backed up in the Tokyo region. No in-app ads, no analytics tools
 
 [[phone:home]]
 
@@ -1670,7 +1670,7 @@ Privacy
 
 ### Your records are yours.
 
-You sign in with Apple; there’s no password. Records are backed up to the cloud in the Tokyo region and synced between your iPhones. Progress photos are never uploaded. There are no ads and no analytics tools.
+You sign in with Apple; there’s no password. Records are backed up to the cloud in the Tokyo region and synced between your iPhones. Progress photos are never uploaded. There are no in-app ads and no analytics tools.
 
 Read the Privacy Policy →
 
@@ -1886,7 +1886,7 @@ ZORVAは、筋トレ記録、HYROXのレースシムと分析、GPSランとル�
 
 - 開発者: 豊澤 朝麻（Asama Toyozawa）、個人開発
 
-- データ: Appleでサインイン、東京リージョンに自動バックアップ、広告・行動分析ツールなし
+- データ: Appleでサインイン、東京リージョンに自動バックアップ、アプリ内広告なし・行動分析ツールなし
 
 - App Store: apps.apple.com/jp/app/id6843887731
 
@@ -2110,7 +2110,7 @@ iPhoneに保存され、サインインしていればクラウド（東京リ�
 
 **広告や行動分析のツールは入っていますか？**
 
-いいえ。広告も行動分析のツールも入っていません。
+アプリ内に広告は表示されず、行動分析のツールも入っていません。InstagramやFacebookに出しているZORVAの広告の効果を測るため、Meta社のツール（Meta SDK）だけが入っています。トレーニングやラン、ヘルスケアのデータがMetaに送られることはありません。詳しくはプライバシーポリシーをご覧ください。
 
 **アカウントを削除するには？**
 
@@ -3361,7 +3361,7 @@ ZORVA（ゾルバ）は、筋トレ・HYROX・ランを記録し、AIコーチ�
 
 - 開発: 豊澤 朝麻（個人開発・日本）。2026年12月にApp Storeで公開
 
-- データ: Appleでサインイン。記録は東京リージョンに自動バックアップ。広告や行動分析ツールはなし
+- データ: Appleでサインイン。記録は東京リージョンに自動バックアップ。アプリ内広告や行動分析ツールはなし
 
 [[phone:home]]
 
@@ -3501,7 +3501,7 @@ JA / EN日本語と英語に対応
 
 ### 記録は、あなたのもの。
 
-サインインは「Appleでサインイン」だけ。パスワードは不要です。記録は東京リージョンのクラウドに自動でバックアップされ、複数のiPhoneで同期。進捗写真はアップロードしません。広告や行動分析のツールは入っていません。
+サインインは「Appleでサインイン」だけ。パスワードは不要です。記録は東京リージョンのクラウドに自動でバックアップされ、複数のiPhoneで同期。進捗写真はアップロードしません。アプリ内に広告はなく、行動分析のツールも入っていません。
 
 プライバシーポリシーを読む →
 

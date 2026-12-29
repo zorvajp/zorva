@@ -11,7 +11,7 @@
 - Languages: Japanese and English. Japanese-first: everyday Japanese foods are based on Japan's Standard Tables of Food Composition (8th edition).
 - Price: free to download. Free forever: workout logging, HYROX sims and history, GPS runs, route suggestions, voice coach, history, recovery map, ranks, crews, body weight and cardio tracking.
 - ZORVA Pro (optional subscription): ¥580/month or ¥4,800/year in Japan; US$4.99/month or US$39.99/year in the US. 7-day free trial. Adds the AI coach, AI nutrition, HYROX Insights and race plan, Run Insights (race predictions and a plan to a goal race, guided on iPhone and Apple Watch), crew challenges with XP rewards, all-time charts and CSV export.
-- Privacy: Sign in with Apple; records backed up in the Tokyo region; progress photos never leave the iPhone; no ads and no analytics tools.
+- Privacy: Sign in with Apple; records backed up in the Tokyo region; progress photos never leave the iPhone; no in-app ads and no analytics tools (Meta's SDK only measures ZORVA's own Instagram/Facebook ads; no workout, run or Health data is sent).
 - Available in 174 countries and regions on the App Store (not mainland China).
 - App Store: https://apps.apple.com/app/id6843887731 (Japan: https://apps.apple.com/jp/app/id6843887731)
 - Website: https://zorvaapp.com/ (English: https://zorvaapp.com/en/)
